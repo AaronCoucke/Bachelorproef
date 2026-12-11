@@ -1,84 +1,150 @@
 %---------- Inleiding ---------------------------------------------------------
-
-% TODO: Is dit voorstel gebaseerd op een paper van Research Methods die je
-% vorig jaar hebt ingediend? Heb je daarbij eventueel samengewerkt met een
-% andere student?
-% Zo ja, haal dan de tekst hieronder uit commentaar en pas aan.
-
-%\paragraph{Opmerking}
-
-% Dit voorstel is gebaseerd op het onderzoeksvoorstel dat werd geschreven in het
-% kader van het vak Research Methods dat ik (vorig/dit) academiejaar heb
-% uitgewerkt (met medesturent VOORNAAM NAAM als mede-auteur).
-% 
-
 \section{Inleiding}%
 \label{sec:inleiding}
 
-Waarover zal je bachelorproef gaan? Introduceer het thema en zorg dat volgende zaken zeker duidelijk aanwezig zijn:
+Vlaanderen telt naar schatting 800.000 laaggeletterde volwassenen, goed voor 18\% van de bevolking tussen 16 en 65 jaar~\autocite{Dewulf2024}. Bij nieuwkomers is de kloof in taalvaardigheid tussen personen met en zonder migratieachtergrond bovendien groter dan in nagenoeg alle andere OESO-landen~\autocite{Dewulf2024}. Tegelijk digitaliseren de Vlaamse overheid en lokale besturen hun dienstverlening steeds verder, onder meer via Mijn Burgerprofiel en digitale loketten. Die platformen veronderstellen echter een functionele geletterdheid en digitale vertrouwdheid die een aanzienlijk deel van de bevolking niet heeft~\autocite{Brotcorne2024}.
 
-\begin{itemize}
-  \item kaderen thema
-  \item de doelgroep
-  \item de probleemstelling en (centrale) onderzoeksvraag
-  \item de onderzoeksdoelstelling
-\end{itemize}
+\subsection{Doelgroep en casus}
 
-Denk er aan: een typische bachelorproef is \textit{toegepast onderzoek}, wat betekent dat je start vanuit een concrete probleemsituatie in bedrijfscontext, een \textbf{casus}. Het is belangrijk om je onderwerp goed af te bakenen: je gaat voor die \textit{ene specifieke probleemsituatie} op zoek naar een goede oplossing, op basis van de huidige kennis in het vakgebied.
+Dit onderzoek richt zich op laaggeletterde nieuwkomers in Waregem en op de maatschappelijk werkers die hen begeleiden. De casus is het Welzijnshuis Waregem. Het Welzijnshuis biedt onder meer ondersteuning bij het installeren en gebruiken van digitale toepassingen (zoals itsme), bij het vertalen en begrijpen van brieven en bij het vinden van de juiste dienst en organiseert digipunten. Vandaag verloopt de communicatie met nieuwkomers vaak via WhatsApp. Mijn eerste indruk is dat op de website weinig informatie snel terug te vinden is en dat een afspraak maken niet vlot verloopt. Ik toets dat in dit onderzoek via de analyse van de website en de interviews met maatschappelijk werkers.
 
-De doelgroep moet ook concreet en duidelijk zijn, dus geen algemene of vaag gedefinieerde groepen zoals \emph{bedrijven}, \emph{developers}, \emph{Vlamingen}, enz. Je richt je in elk geval op it-professionals, een bachelorproef is geen populariserende tekst. Eén specifiek bedrijf (die te maken hebben met een concrete probleemsituatie) is dus beter dan \emph{bedrijven} in het algemeen.
+\subsection{Probleemstelling}
 
-Formuleer duidelijk de onderzoeksvraag! De begeleiders lezen nog steeds te veel voorstellen waarin we geen onderzoeksvraag terugvinden.
+Laaggeletterde nieuwkomers ondervinden een dubbele drempel: ze kampen met taalproblemen en met een beperkte digitale vaardigheid. Daardoor vallen ze vaak terug op hulp van derden en maatschappelijk werkers, wat het risico op afhankelijkheid en sociale uitsluiting vergroot~\autocite{Droogmans2016}. Digitale overheidsplatformen moeten voldoen aan de Europese toegankelijkheidsnorm, die verwijst naar de WCAG-richtlijnen op niveau AA~\autocite{EN301549}. Die richtlijnen houden echter onvoldoende rekening met de cognitieve, taalkundige en digitale drempels van laaggeletterden~\autocite{Brotcorne2024}. Onderzoek naar interfaces voor laaggeletterden benadrukt dat die eenvoudig, duidelijk en doelgericht moeten zijn~\autocite{Guimaraes2022}. In de lokale dienstverlening van het Welzijnshuis is zo'n vereenvoudigde, pictogram- en spraakgestuurde aanpak nog niet geïmplementeerd.
 
-Schrijf ook iets over de doelstelling. Wat zie je als het concrete eindresultaat van je onderzoek, naast de uitgeschreven scriptie? Is het een proof-of-concept, een rapport met aanbevelingen, \ldots Met welk eindresultaat kan je je bachelorproef als een succes beschouwen?
+\subsection{Onderzoeksvraag}
+
+De centrale onderzoeksvraag luidt:
+
+\begin{quote}
+    \emph{Hoe kan een full stack-webapplicatie met vereenvoudigde, visueel en/of spraakgestuurde interactie ontworpen en gerealiseerd worden om de digitale dienstverlening van het Welzijnshuis Waregem toegankelijker te maken voor laaggeletterde nieuwkomers?}
+\end{quote}
+
+Ze wordt beantwoord aan de hand van zeven deelvragen, verdeeld over een probleemdomein en een oplossingsdomein. De onderzoekstechnieken per deelvraag staan in sectie~\ref{sec:methodologie}.
+
+\textbf{Deelvragen over het probleemdomein}
+\begin{enumerate}
+    \item Welke knelpunten en drempels ervaren laaggeletterde nieuwkomers en maatschappelijk werkers in de huidige digitale dienstverlening van het Welzijnshuis?
+    \item In welke mate dekken de WCAG-richtlijnen de noden van laaggeletterde nieuwkomers en welke aanvullende richtlijnen en interactiepatronen verlagen de drempels volgens de literatuur?
+    \item Welke kernfunctionaliteiten zijn nodig voor een haalbaar MVP, gegeven de noden van de eindgebruikers?
+\end{enumerate}
+
+\textbf{Deelvragen over het oplossingsdomein}
+\begin{enumerate}
+    \setcounter{enumi}{3}
+    \item Welke full stack-architectuur en technologiekeuzes zijn het meest geschikt om deze kernfunctionaliteiten te realiseren en waarom?
+    \item Hoe kunnen de UI/UX-principes voor laaggeletterde gebruikers vertaald worden naar een werkende, mobiel-vriendelijke applicatie?
+    \item In welke mate verlaagt het prototype de ervaren drempels ten opzichte van de huidige website van het Welzijnshuis, ook wat betreft het vinden, openen en begrijpen van de applicatie zelf?
+    \item Welke ondersteuning hebben laaggeletterde nieuwkomers nodig bij de geselecteerde kerntaken met de huidige website en met het prototype, welke mogelijke gevolgen zien maatschappelijk werkers voor hun begeleiding?
+\end{enumerate}
+
+\subsection{Onderzoeksdoelstelling}
+
+Het concrete eindresultaat is een werkend prototype (MVP) van een mobiel-vriendelijke webapplicatie, samen met een evaluatie van de bruikbaarheid ervan bij de doelgroep. Het MVP beperkt zich tot een klein aantal kerntaken (maximaal vier) die uit het vooronderzoek naar voren komen. De bachelorproef is geslaagd als het prototype bij die kerntaken aantoonbaar minder hulp en tijd vraagt dan de huidige dienstverlening en als het Welzijnshuis het prototype kan gebruiken als basis voor verdere ontwikkeling.
 
 %---------- Stand van zaken ---------------------------------------------------
-
 \section{Literatuurstudie}%
 \label{sec:literatuurstudie}
 
-Hier beschrijf je de \emph{state-of-the-art} rondom je gekozen onderzoeksdomein, d.w.z.\ een inleidende, doorlopende tekst over het onderzoeksdomein van je bachelorproef. Je steunt daarbij heel sterk op de professionele \emph{vakliteratuur}, en niet zozeer op populariserende teksten voor een breed publiek. Wat is de huidige stand van zaken in dit domein, en wat zijn nog eventuele open vragen (die misschien de aanleiding waren tot je onderzoeksvraag!)?
+\subsection{Laaggeletterdheid en de digitale kloof}
 
-Je mag de titel van deze sectie ook aanpassen (literatuurstudie, stand van zaken, enz.). Zijn er al gelijkaardige onderzoeken gevoerd? Wat concluderen ze? Wat is het verschil met jouw onderzoek?
+Laaggeletterdheid beperkt niet alleen het begrijpen van geschreven informatie, maar ook de deelname aan een samenleving waarin diensten steeds vaker digitaal worden aangeboden~\autocite{Dewulf2024}. Digitale uitsluiting treft vooral mensen die al kwetsbaar zijn en digitale vaardigheden blijken bovendien niet los te staan van taal- en leesvaardigheid~\autocite{Brotcorne2024}. Voor nieuwkomers komt daar de taalbarrière bij. Zij zijn daardoor sterk afhankelijk van derden, wat hun zelfredzaamheid en maatschappelijke participatie beperkt~\autocite{Droogmans2016}. Het Vlaamse beleid erkent dit probleem en benadrukt digitale inclusie als aandachtspunt, onder meer in het inburgeringstraject~\autocite{VlaanderenInburgering}.
 
-Verwijs bij elke introductie van een term of bewering over het domein naar de vakliteratuur, bijvoorbeeld~\autocite{Hykes2013}! Denk zeker goed na welke werken je refereert en waarom.
+\subsection{Toegankelijkheid voorbij WCAG}
 
-Draag zorg voor correcte literatuurverwijzingen! Een bronvermelding hoort thuis \emph{binnen} de zin waar je je op die bron baseert, dus niet er buiten! Maak meteen een verwijzing als je gebruik maakt van een bron. Doe dit dus \emph{niet} aan het einde van een lange paragraaf. Baseer nooit teveel aansluitende tekst op eenzelfde bron.
+De WCAG-richtlijnen vormen de standaard voor webtoegankelijkheid~\autocite{WCAG21}. Toch dekken ze de noden van laaggeletterden maar gedeeltelijk. Zo is de richtlijn over leesniveau (succescriterium 3.1.5) enkel opgenomen op het hoogste conformiteitsniveau (AAA)~\autocite{WCAG21}, terwijl de Europese norm voor overheidswebsites niveau AA vereist~\autocite{EN301549}. Een website kan dus formeel toegankelijk zijn en toch onbruikbaar blijven voor wie moeilijk leest. Aanvullende richtlijnen voor inclusief ontwerp~\autocite{Mediawijs} en voor schrijven voor lagergeletterde gebruikers~\autocite{NNGroup} zijn daarom nodig.
 
-Als je informatie over bronnen verzamelt in JabRef, zorg er dan voor dat alle nodige info aanwezig is om de bron terug te vinden (zoals uitvoerig besproken in de lessen Research Methods).
+\subsection{Vereenvoudigde, visuele en spraakgestuurde interactie}
 
-% Voor literatuurverwijzingen zijn er twee belangrijke commando's:
-% \autocite{KEY} => (Auteur, jaartal) Gebruik dit als de naam van de auteur
-%   geen onderdeel is van de zin.
-% \textcite{KEY} => Auteur (jaartal)  Gebruik dit als de auteursnaam wel een
-%   functie heeft in de zin (bv. ``Uit onderzoek door Doll & Hill (1954) bleek
-%   ...'')
+Interfaces voor laaggeletterde gebruikers moeten volgens de literatuur eenvoudig, duidelijk en objectief zijn en rekening houden met de concrete moeilijkheden van die gebruikers~\autocite{Guimaraes2022}. Voor de taal zelf bestaan praktische schrijfrichtlijnen voor gebruikers met een lager leesniveau~\autocite{NNGroup}. Pictogrammen en spraak worden in de praktijk gebruikt als aanvulling op tekst, bijvoorbeeld met de pictogrammen van Sclera~\autocite{Sclera}. Er bestaan ook concrete aanbevelingen voor een toegankelijke digitale wereld in Vlaanderen~\autocite{SAAMO2024}.
 
-Je mag deze sectie nog verder onderverdelen in subsecties als dit de structuur van de tekst kan verduidelijken.
+\subsection{Open vraag}
+
+De literatuur bevat dus richtlijnen en losse toepassingen, maar weinig onderzoek naar de concrete integratie ervan in de dienstverlening van een lokaal welzijnsloket, met maatschappelijk werkers als centrale gebruikers. Deze bachelorproef wil dat tekort aanvullen.
 
 %---------- Methodologie ------------------------------------------------------
 \section{Methodologie}%
 \label{sec:methodologie}
 
-Hier beschrijf je hoe je van plan bent het onderzoek te voeren. Welke onderzoekstechniek ga je toepassen om elk van je onderzoeksvragen te beantwoorden? Gebruik je hiervoor literatuurstudie, interviews met belanghebbenden (bv.~voor requirements-analyse), experimenten, simulaties, vergelijkende studie, risico-analyse, PoC, \ldots?
+Deze bachelorproef is toegepast onderzoek in de vorm van een proof-of-concept: een prototype (MVP) wordt iteratief ontworpen, gebouwd en geëvalueerd voor één casus, het Welzijnshuis Waregem.
 
-Valt je onderwerp onder één van de typische soorten bachelorproeven die besproken zijn in de lessen Research Methods (bv.\ vergelijkende studie of risico-analyse)? Zorg er dan ook voor dat we duidelijk de verschillende stappen terug vinden die we verwachten in dit soort onderzoek!
+\subsection{Onderzoekstechnieken per deelvraag}
 
-Vermijd onderzoekstechnieken die geen objectieve, meetbare resultaten kunnen opleveren. Enquêtes, bijvoorbeeld, zijn voor een bachelorproef informatica meestal \textbf{niet geschikt}. De antwoorden zijn eerder meningen dan feiten en in de praktijk blijkt het ook bijzonder moeilijk om voldoende respondenten te vinden. Studenten die een enquête willen voeren, hebben meestal ook geen goede definitie van de populatie, waardoor ook niet kan aangetoond worden dat eventuele resultaten representatief zijn.
+{\small
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{@{}p{0.07\columnwidth}p{0.85\columnwidth}@{}}
+        \textbf{Nr.} & \textbf{Techniek} \\ \hline
+        1 & Semi-gestructureerde interviews met maatschappelijk werkers (ook over de taken waarbij veel ondersteuning nodig is), observatie tijdens een digipunt en analyse van de huidige website. \\
+        2 & Literatuurstudie, aangevuld met een WCAG-analyse van de huidige website. \\
+        3 & Requirementsanalyse met MoSCoW-prioritering, op basis van de interviews, de observatie en de literatuur. \\
+        4 & Onderbouwde keuze op basis van de requirements, met een korte vergelijking van alternatieven. \\
+        5 & Iteratieve ontwikkeling van het prototype, met wireframes die aan een maatschappelijk werker worden voorgelegd. \\
+        6 & Gebruikerstesten met dezelfde taken op de huidige website en op het prototype, aangevuld met een controle van het begrip van de pictogrammen en van de vindbaarheid van de applicatie. \\
+        7 & Registratie van het aantal, de aard en de duur van de hulp tijdens de gebruikerstesten, aangevuld met een nabespreking met maatschappelijk werkers. \\
+    \end{tabular}
+}
 
-Uit dit onderdeel moet duidelijk naar voor komen dat je bachelorproef ook technisch voldoen\-de diepgang zal bevatten. Het zou niet kloppen als een bachelorproef informatica ook door bv.\ een student marketing zou kunnen uitgevoerd worden.
+\subsection{Aanpak}
 
-Je beschrijft ook al welke tools (hardware, software, diensten, \ldots) je denkt hiervoor te gebruiken of te ontwikkelen.
+\textbf{Analyse.} Ik interview enkele maatschappelijk werkers van het Welzijnshuis (de eindgebruikers die de nieuwkomers begeleiden) en observeer, indien mogelijk, een digipunt. Zo breng ik de meest voorkomende vragen in kaart, zoals itsme installeren, brieven begrijpen en de weg vinden in de diensten en peil ik bij welke taken veel ondersteuning nodig is. Op basis van de literatuur en de interviews stel ik de requirements op en prioriteer ik die met MoSCoW. De concrete functies van het MVP laat ik zoveel mogelijk volgen uit de interviews, de observatie en de noden van de gebruikers, zodat de behoefte van de gebruiker het vertrekpunt is en niet de technologie. Het MVP beperk ik tot maximaal vier kerntaken die uit dit vooronderzoek naar voren komen. In de eerste versie verwijst de applicatie voor het vertalen van brieven door naar bestaande tools in plaats van zelf te vertalen.
 
-Probeer ook een tijdschatting te maken. Hoe lang zal je met elke fase van je onderzoek bezig zijn en wat zijn de concrete \emph{deliverables} in elke fase?
+\textbf{Ontwerp en realisatie.} Ik werk eerst wireframes uit en leg die voor aan een maatschappelijk werker. Daarna bouw ik het prototype in korte iteraties, mobile-first, met korte visuele instructies, pictogrammen, klare taal en spraakondersteuning. Pictogrammen en spraak zijn niet automatisch voor iedereen duidelijk. Daarom voorzie ik bij elke spraakfunctie een alternatief zonder spraak en een duidelijke mogelijkheid om menselijke hulp te vragen. Ik onderzoek ook wat er gebeurt wanneer de spraakherkenning iemand niet verstaat, naast de beperkingen op vlak van browserondersteuning, kwaliteit voor anderstalige sprekers en privacy. Het technisch luik blijft beperkt tot wat de kerntaken nodig hebben, zodat er voldoende tijd overblijft om het prototype bij te sturen op basis van feedback. Indien de requirements dat vereisen, omvat het een eenvoudige beheersmodule voor medewerkers met rolgebaseerde toegang en veilig sessiebeheer~\autocite{OWASP} en de integratie van spraakherkenning en spraaksynthese via de Web Speech API~\autocite{MDNSpeech}.
+
+\textbf{Evaluatie.} Een kleine groep gebruikers (minstens vijf deelnemers: maatschappelijk werkers en, indien toegestaan, enkele nieuwkomers tijdens een digipunt) voert met zowel de huidige website als het prototype dezelfde vier kerntaken uit, bijvoorbeeld een afspraak maken, de juiste dienst vinden, uitleg over het installeren van itsme terugvinden en doorverwezen worden voor het begrijpen van een brief. Omdat een deelnemer die de taak al op de ene versie heeft uitgevoerd de opdracht kent, draai ik, indien haalbaar, de volgorde om bij een deel van de deelnemers. De resultaten van nieuwkomers en maatschappelijk werkers analyseer ik afzonderlijk. Ik meet:
+\begin{itemize}
+    \item het slagingspercentage per taak;
+    \item de tijd per taak;
+    \item het aantal fouten;
+    \item het aantal, de aard en de duur van de hulpvragen aan de begeleider.
+\end{itemize}
+Vooraf leg ik in een testprotocol vast wat ik precies meet: een taak is geslaagd wanneer de deelnemer het doel bereikt zonder dat de begeleider de taak overneemt, een fout is een handeling die niet naar het doel van de taak leidt en een hulpvraag is elke vraag om uitleg of hulp of elke tussenkomst van de begeleider. Daarnaast onderzoek ik of gebruikers de applicatie zelf kunnen vinden, openen en begrijpen en of de pictogrammen worden begrepen.
+
+Aanvullend gebruik ik de gestandaardiseerde System Usability Scale (SUS) en een geautomatiseerde WCAG-controle (Lighthouse en axe). Omdat de SUS een geschreven vragenlijst is, neem ik die mondeling af, met ondersteuning van smileys. Ik test vooraf of de vragen en smileys duidelijk zijn en stel de vragen telkens op dezelfde, neutrale manier. Ik vermeld in de methodologie van de bachelorproef dat het om een aangepaste afname gaat. De SUS vul ik aan met enkele korte vragen: ``Wat vond je gemakkelijk?'', ``Waar liep je vast?'' en ``Zou je dit de volgende keer alleen kunnen?''. Na de tests vraag ik aan de maatschappelijk werkers of de toepassing volgens hen werk wegneemt, werk verschuift of nieuwe taken veroorzaakt. Omdat het om een kleine steekproef gaat, zijn de resultaten indicatief en niet statistisch representatief.
+
+\subsection{Tools}
+
+\begin{itemize}
+    \item \textbf{Front-end:} React, mobile-first, met Web Speech API en pictogrammen van Sclera 
+    \item \textbf{Back-end:} NestJS (Node.js) met Drizzle ORM en een MySQL-database
+    \item \textbf{Ontwerp:} Figma voor wireframes en klikbaar prototype
+    \item \textbf{Kwaliteit:} Lighthouse, axe en geautomatiseerde tests
+\end{itemize}
+
+\subsection{Risico's, beperkingen en randvoorwaarden}
+
+Het diensthoofd van het Welzijnshuis heeft toestemming gegeven voor de samenwerking maar nog niet voor de gebruikerstesten. Bij testen met deelnemers hanteer ik geïnformeerde toestemming met een begrijpelijke, mondeling toegelichte verklaring en verwerk ik de resultaten anoniem. Als testen met nieuwkomers niet mogelijk blijken, evalueer ik het prototype met maatschappelijk werkers. Zij kunnen goed beoordelen of de inhoud klopt en of het prototype bruikbaar is in hun werking, maar ze kunnen de ervaring van laaggeletterde nieuwkomers niet volledig vervangen. In dat geval vermeld ik expliciet dat de toegankelijkheid voor de doelgroep niet rechtstreeks is aangetoond.
+
+Een beperking is dat de vergelijking met de huidige website het effect van het geheel meet. Het afzonderlijke effect van pictogrammen, spraak en klare taal kan ik daardoor niet isoleren. Dat is een bewuste keuze, omdat de concrete meerwaarde voor het Welzijnshuis centraal staat. Een tweede beperking is dat een korte test van een prototype niet kan aantonen dat de totale werkdruk van maatschappelijk werkers daalt. Ik formuleer mijn conclusie daarom voorzichtig, als een mogelijke vermindering van de begeleiding bij specifieke taken.
+
+\subsection{Tijdsplanning}
+
+{\small
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{@{}p{0.17\columnwidth}p{0.38\columnwidth}p{0.38\columnwidth}@{}}
+        \textbf{Weken} & \textbf{Fase} & \textbf{Deliverable} \\ \hline
+        1--2 (08/02) & Literatuurstudie, interviews en observatie & Knelpuntenanalyse \\
+        3--4 & Requirements, wireframes, architectuur & Requirementsdocument, wireframes \\
+        5--8 & Iteratieve ontwikkeling van het MVP, met bijsturing op feedback & Werkend prototype \\
+        9--10 & Gebruikerstesten (met pilot), WCAG-controle en nabespreking & Testresultaten \\
+        11--12 (03/05) & Analyse, conclusies, afwerking & Eerste draft \\
+    \end{tabular}
+}
+
+\medskip
+Het schrijven van de bachelorproef loopt parallel met alle fasen.
 
 %---------- Verwachte resultaten ----------------------------------------------
 \section{Verwacht resultaat, conclusie}%
 \label{sec:verwachte_resultaten}
 
-Hier beschrijf je welke resultaten je verwacht. Als je metingen en simulaties uitvoert, kan je hier al mock-ups maken van de grafieken samen met de verwachte conclusies. Benoem zeker al je assen en de onderdelen van de grafiek die je gaat gebruiken. Dit zorgt ervoor dat je concreet weet welk soort data je moet verzamelen en hoe je die moet meten.
+Ik verwacht dat de interviews bevestigen dat de drempels zowel in taal als in digitale vaardigheid liggen en dat maatschappelijk werkers veel tijd besteden aan het begeleiden bij steeds dezelfde taken. Het resultaat is een werkend prototype met de belangrijkste functionaliteiten uit de MoSCoW-analyse.
 
-Wat heeft de doelgroep van je onderzoek aan het resultaat? Op welke manier zorgt jouw bachelorproef voor een meerwaarde?
+Bij de evaluatie verwacht ik dat het prototype ten opzichte van de huidige website bij de geteste kerntaken:
+\begin{itemize}
+    \item een hoger slagingspercentage per taak oplevert;
+    \item minder tijd per taak vraagt;
+    \item minder hulpvragen aan de begeleider oplevert.
+\end{itemize}
+De motivatie is dat klare taal de leesbelasting verlaagt~\autocite{NNGroup} en dat eenvoudige, duidelijke interfaces beter aansluiten bij de noden van laaggeletterden~\autocite{Guimaraes2022}. Ik verwacht dat pictogrammen en spraak die effecten kunnen versterken, op voorwaarde dat de gebruikers ze begrijpen. Dat toets ik expliciet.
 
-Hier beschrijf je wat je verwacht uit je onderzoek, met de motivatie waarom. Het is \textbf{niet} erg indien uit je onderzoek andere resultaten en conclusies vloeien dan dat je hier beschrijft: het is dan juist interessant om te onderzoeken waarom jouw hypothesen niet overeenkomen met de resultaten.
-
+Voor het Welzijnshuis betekent dit een concreet, uitbreidbaar prototype dat de zelfredzaamheid van nieuwkomers kan vergroten en bij specifieke taken mogelijk minder begeleiding van maatschappelijk werkers vraagt. Een korte test toont niet aan dat de totale werkdruk daalt, dus ik formuleer die conclusie voorzichtig. Voor de doelgroep betekent het meer onafhankelijkheid in het contact met de dienstverlening. Als de resultaten afwijken van deze verwachtingen, is dat evengoed informatief, want dan kan ik analyseren welke drempels het prototype niet wegneemt.
